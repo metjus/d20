@@ -36,7 +36,8 @@ if ($cfg['type'] === 'home') {
            'datePublished' => $post['date'], 'wordCount' => words(pair($post['body'])),
            'author' => ['@type' => 'Person', 'name' => site()['operator'], 'url' => abs_url('projekt')],
            'publisher' => ['@type' => 'Organization', 'name' => site()['name'], 'url' => site()['url'] . '/', 'logo' => site()['url'] . '/img/icon-512.png'],
-           'image' => site()['url'] . $og, 'mainEntityOfPage' => $here]
+           'image' => site()['url'] . $og, 'mainEntityOfPage' => $here,
+           'citation' => array_column($post['sources'] ?? [], 'u')]
         : ($cfg['type'] === 'app'
         ? ['@type' => 'WebApplication', 'name' => $name, 'url' => $here, 'description' => $desc, 'inLanguage' => $LANG,
            'applicationCategory' => 'GameApplication', 'operatingSystem' => 'Any', 'browserRequirements' => 'Requires JavaScript',
