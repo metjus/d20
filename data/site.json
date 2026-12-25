@@ -44,7 +44,7 @@
       "scripts": [
         "guides"
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-25"
     },
     "postava": {
       "url": {
@@ -124,7 +124,7 @@
       "type": "article",
       "parent": "navody",
       "scripts": [],
-      "updated": "2026-11-21"
+      "updated": "2026-12-25"
     },
     "rasy": {
       "url": {
