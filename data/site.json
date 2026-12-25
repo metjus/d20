@@ -30,7 +30,7 @@
         "data",
         "home"
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-25",
       "texts": [
         "map"
       ]
@@ -114,7 +114,7 @@
       },
       "type": "about",
       "scripts": [],
-      "updated": "2026-11-01"
+      "updated": "2026-12-25"
     },
     "povolania": {
       "url": {
@@ -278,7 +278,7 @@
         "harok",
         "suboj"
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-25"
     },
     "kuzla": {
       "url": {
@@ -308,7 +308,7 @@
         "npc",
         "suboj"
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-25"
     },
     "bg3": {
       "url": {
@@ -353,7 +353,106 @@
         "postava",
         "kocky"
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-25"
+    },
+    "zacat": {
+      "url": {
+        "sk": "/navody/ako-zacat-hrat-dnd/",
+        "en": "/en/guides/how-to-start-playing-dnd/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "postava",
+        "kocky",
+        "harok"
+      ],
+      "updated": "2026-12-25"
+    },
+    "povolanie": {
+      "url": {
+        "sk": "/navody/ktore-povolanie-vybrat/",
+        "en": "/en/guides/which-dnd-class-to-play/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "postava",
+        "harok",
+        "kocky"
+      ],
+      "updated": "2026-12-25"
+    },
+    "prirucka": {
+      "url": {
+        "sk": "/navody/prirucka-dungeon-mastera/",
+        "en": "/en/guides/new-dungeon-master-guide/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "suboj",
+        "npc",
+        "pribeh"
+      ],
+      "updated": "2026-12-25"
+    },
+    "boj": {
+      "url": {
+        "sk": "/navody/suboj-v-dnd/",
+        "en": "/en/guides/dnd-combat-guide/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "suboj",
+        "kocky",
+        "harok"
+      ],
+      "updated": "2026-12-25"
+    },
+    "rola": {
+      "url": {
+        "sk": "/navody/ako-hrat-rolu/",
+        "en": "/en/guides/how-to-roleplay-in-dnd/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "postava",
+        "harok",
+        "npc"
+      ],
+      "updated": "2026-12-25"
+    },
+    "dobrodruzstvo": {
+      "url": {
+        "sk": "/navody/ako-napisat-dobrodruzstvo/",
+        "en": "/en/guides/write-your-first-adventure/"
+      },
+      "type": "post",
+      "parent": "navody",
+      "scripts": [],
+      "related": [
+        "pribeh",
+        "npc",
+        "poklad"
+      ],
+      "updated": "2026-12-25"
+    },
+    "kontakt": {
+      "url": {
+        "sk": "/kontakt/",
+        "en": "/en/contact/"
+      },
+      "type": "page",
+      "scripts": [],
+      "updated": "2026-12-25"
     }
   },
   "library": [
