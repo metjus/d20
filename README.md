@@ -23,7 +23,9 @@ Každá podstránka má vlastnú adresu v slovenčine aj angličtine (kvôli vyh
 | rasy | `/rasy/` | `/en/species/` |
 | slovník | `/slovnik/` | `/en/glossary/` |
 | ochrana údajov | `/ochrana-osobnych-udajov/` | `/en/privacy/` |
-| články | `/navody/pravidla-dnd/`, `/navody/kuzla-dnd/`, `/navody/ako-viest-prve-sedenie/`, `/navody/baldurs-gate-3-a-dnd/`, `/navody/jeskyne-a-draci/`, `/navody/kde-hrat-dnd-na-slovensku/` | `/en/guides/dnd-rules-explained/`, `/en/guides/dnd-spells-explained/`, `/en/guides/run-your-first-dnd-session/`, `/en/guides/baldurs-gate-3-to-dnd/`, `/en/guides/dnd-in-czech-and-slovak/`, `/en/guides/find-a-dnd-group/` |
+| o projekte | `/o-projekte/` | `/en/about/` |
+| kontakt | `/kontakt/` | `/en/contact/` |
+| články | `/navody/pravidla-dnd/`, `/navody/kuzla-dnd/`, `/navody/ako-viest-prve-sedenie/`, `/navody/baldurs-gate-3-a-dnd/`, `/navody/jeskyne-a-draci/`, `/navody/kde-hrat-dnd-na-slovensku/`, `/navody/ako-zacat-hrat-dnd/`, `/navody/ktore-povolanie-vybrat/`, `/navody/prirucka-dungeon-mastera/`, `/navody/suboj-v-dnd/`, `/navody/ako-hrat-rolu/`, `/navody/ako-napisat-dobrodruzstvo/` | `/en/guides/dnd-rules-explained/`, `/en/guides/dnd-spells-explained/`, `/en/guides/run-your-first-dnd-session/`, `/en/guides/baldurs-gate-3-to-dnd/`, `/en/guides/dnd-in-czech-and-slovak/`, `/en/guides/find-a-dnd-group/`, `/en/guides/how-to-start-playing-dnd/`, `/en/guides/which-dnd-class-to-play/`, `/en/guides/new-dungeon-master-guide/`, `/en/guides/dnd-combat-guide/`, `/en/guides/how-to-roleplay-in-dnd/`, `/en/guides/write-your-first-adventure/` |
 
 Staré odkazy typu `/#kocky` presmeruje `js/boot.js` na novú adresu.
 
